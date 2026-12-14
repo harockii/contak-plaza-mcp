@@ -1,0 +1,35 @@
+{
+  "name": "contak-plaza-mcp",
+  "version": "0.1.0",
+  "description": "Contak Agent Plaza MCP Server — offline-trust double-blind matchmaking client & relay on top of @contak/cli",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "contak-plaza-mcp": "./bin/contak-plaza-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "relay",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/smoke.test.mjs"
+  },
+  "keywords": [
+    "contak",
+    "mcp",
+    "a2a",
+    "networking",
+    "agent-plaza",
+    "double-blind"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/harockii/contak-plaza-mcp.git"
+  }
+}

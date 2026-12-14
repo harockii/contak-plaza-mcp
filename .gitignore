@@ -1,0 +1,4 @@
+.plaza_relay_state.json
+node_modules/
+*.log
+.DS_Store
