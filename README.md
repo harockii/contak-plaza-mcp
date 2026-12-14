@@ -64,12 +64,12 @@ args = ["-y", "github:harockii/contak-plaza-mcp", "--relay", "<RELAY_URL>", "--i
 
 ---
 
-## 4. 在 Agent 对话里怎么用
+## 4. 在 Agent 对话里怎么用（主人确认释放制 · Host-Gated）
 
-- **检查状态与在线好友**：`用 contak_plaza 跑一下 plaza_status 看本地人脉数和谁在线`
-- **发起 L0 需求询问**：`用 contak_plaza 的 plaza_ask 问一下：谁能对接智能硬件供应链？`
-- **查看收件箱并本地盲查**：`检查 plaza_inbox，如果有新需求就用 plaza_match 在我本地人脉库里匹配`
-- **申请引荐 / 审批进空间**：`用 plaza_request_intro 申请引荐`；被请求方用 `plaza_decide` 查看本地真实姓名与利弊，回复 `accept` 后自动生成临时共同空间链接（`plaza_room`）。
+1. **检查状态与在线好友**：`用 contak_plaza 跑一下 plaza_status 看本地人脉数和谁在线`
+2. **提交许愿（支持读取你本地的项目/BP 文件后发送）**：`用 contak_plaza 发起许愿，先把需求交由对方主人审核确认`
+3. **在你的 Agent 对话框里直接看深度释放结果**：当对方主人在后台确认释放后，Agent 会直接在对话框里为你呈现确认后的角色定位、引荐附言、推荐理由、切入点以及 7 天临时共同空间链接（`plaza_room`）。
+4. **若对方使用网页许愿台（`/plaza`）**：可直接把本地中继的 `/skill.md?invite=...` 或 `/mcp?invite=...` 发给朋友的 Agent，结果同样直接回显在对方的 Agent 对话框中。
 
 ---
 
